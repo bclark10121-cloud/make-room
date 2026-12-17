@@ -6,6 +6,7 @@ Updated 2026-12-17. BC decides the order.
 
 - 0.1.0 The first room (2026-12-16). A chalk hill to dig. Coal and ironstone in topsoil and clay. Wall jumps and free Rope. The trader's card asks for a room 3 wide and 2 tall. Dig it, invite the trader, a white chimney smokes on the grass and the trader buys your lumps at the door. A bigger sack in the shop. The Down the shaft start screen, the Pick in the ground icon, five save slots and the standard Settings.
 - 0.2.0 The digger (2026-12-17). The digger is a rendered 3D toy model now: 41 frames in 10 moves (stand, walk, dig sideways, dig down, jump, fall, land, wall slide, wall kick and Rope), made through Gemini and Meshy and rendered in Blender. The pick swing lands on each hit. The sack on the back grows as it fills. The lamp glows softly. The start screen digger rides the lift in the new look.
+- 0.2.1 The calmer walk (2026-12-17). The digger walks at about 4 strides a second instead of 6. His feet slide a little. A number in `data/tuning.json` (`look.walk_cadence`) sets it.
 
 ## Now
 
@@ -55,7 +56,6 @@ Updated 2026-12-17. BC decides the order.
 
 ## Review notes from 0.2.0 (G7.14, small things for BC to pick)
 
-- A calmer walk. The toy's short legs make the no-slide walk a quick scamper, about 6 full strides (12 steps) a second. A longer stride value would slow the legs to about 4 strides a second with a little foot slide.
 - The lamp light and the lump target ignore the short landing squash, so for 0.14 s after a moving landing they sit 2 to 3 units off the drawn digger.
 - The sheet has no gap between cells. Nothing bleeds at phone size, but a 2 pixel gap would make mipmaps safe at every size.
 - The sheet imports lossless, not VRAM compressed (E3.3 lists VRAM compression). Fine for 2D art, worth a look if memory gets tight.
@@ -90,3 +90,4 @@ Updated 2026-12-17. BC decides the order.
 - 2026-12-16, night: "Yes, start 0.1". Brief approved. The game starts.
 - 2026-12-16, night: "in the next release, we need a higher resolution and better animated main chararacter and then start adding background images for rocks and ground". Then "After 0.1 ships". 0.1 ships with the drawn toy look. 0.2 is the new digger, 0.3 the rock and ground pictures. The ridge moves to 0.4.
 - 2026-12-17: "Start 0.2". 0.2 The digger starts.
+- 2026-12-17: "Calmer walk first". 0.2.1 The calmer walk comes before 0.3: about 4 strides a second, a little foot slide.
