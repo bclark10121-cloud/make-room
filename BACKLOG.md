@@ -7,18 +7,19 @@ Updated 2026-12-17. BC decides the order.
 - 0.1.0 The first room (2026-12-16). A chalk hill to dig. Coal and ironstone in topsoil and clay. Wall jumps and free Rope. The trader's card asks for a room 3 wide and 2 tall. Dig it, invite the trader, a white chimney smokes on the grass and the trader buys your lumps at the door. A bigger sack in the shop. The Down the shaft start screen, the Pick in the ground icon, five save slots and the standard Settings.
 - 0.2.0 The digger (2026-12-17). The digger is a rendered 3D toy model now: 41 frames in 10 moves (stand, walk, dig sideways, dig down, jump, fall, land, wall slide, wall kick and Rope), made through Gemini and Meshy and rendered in Blender. The pick swing lands on each hit. The sack on the back grows as it fills. The lamp glows softly. The start screen digger rides the lift in the new look.
 - 0.2.1 The calmer walk (2026-12-17). The digger walks at about 4 strides a second instead of 6. His feet slide a little. A number in `data/tuning.json` (`look.walk_cadence`) sets it.
+- 0.3.0 The ground (2026-12-17). Painted topsoil, clay and edge stone in play, a soft wave where topsoil meets clay and the ground faintly on dug walls. Six painted coal and ironstone lumps. The start screen rides down through painted topsoil, clay, chalk, gravel and stone. Made through Gemini and `tools/ground/make_ground.py`.
 
 ## Now
 
-- 0.3 The ground. Next, on BC's go.
+- 0.4 The ridge. Next, on BC's go.
 
 ## Asked for by BC, not built yet
 
-- Painted pictures for the rocks and the ground (2026-12-16 night). Release 0.3 The ground.
+- None. The painted rocks and ground (2026-12-16 night) shipped in 0.3.0.
 
 ## Release plan (from `ideas/n3/PLAN.md`)
 
-- 0.3 The ground: painted pictures for topsoil, clay, chalk, gravel, stone and the ore lumps.
+- 0.3 The ground: done in 0.3.0. Chalk and gravel are painted and wait for 0.6.
 - 0.4 The ridge: a second family and the room shapes that follow.
 - 0.5 The lift: a lift down the main shaft. Rope came early, in 0.1.
 - 0.6 Loose ground: gravel that slides when you dig under it.
@@ -62,6 +63,17 @@ Updated 2026-12-17. BC decides the order.
 - `digger_art.gd` can load a raw sheet from outside `res://` for the test stub. Only the tests use it. It could move into the test.
 - In the Rope pose the raised near arm hides the face.
 
+## Review notes from 0.3.0 (G7.14 and the look check, small things for BC to pick)
+
+- The topsoil is a medium brown, lighter than the near black topsoil in the approved hill picture. A tint number in `data/hill.json` or a darker source picture would fix it.
+- On the start screen the gravel band reads close to cobbles, and upright the clay to chalk join reads a little hard.
+- A floor lump after a reload may show another of its three pictures, once, at load. Saving the picture would add one field to the save.
+- Not yet tried on a phone's graphics chip. Check the painted ground on BC's phone.
+- `make_ground.py --check` checks the mipmaps but not the lossless import setting.
+- `art_src/ground/chalk.jpg` and `art_src/ground/draft/chalk.jpg` are the same file, stored twice (0.5 MB).
+- The start screen's chalk span and join blend numbers are code constants in `title_art.gd`, like the rest of that scene.
+- Two readers of `data/ores.json`: `hill.gd` for play and `HillArt.ore_defs()` for the cart.
+
 ## Later
 
 - A sideways hill: dig into a cliff face, not down.
@@ -91,3 +103,4 @@ Updated 2026-12-17. BC decides the order.
 - 2026-12-16, night: "in the next release, we need a higher resolution and better animated main chararacter and then start adding background images for rocks and ground". Then "After 0.1 ships". 0.1 ships with the drawn toy look. 0.2 is the new digger, 0.3 the rock and ground pictures. The ridge moves to 0.4.
 - 2026-12-17: "Start 0.2". 0.2 The digger starts.
 - 2026-12-17: "Calmer walk first". 0.2.1 The calmer walk comes before 0.3: about 4 strides a second, a little foot slide.
+- 2026-12-17: "lets work on make room game next release". 0.3 The ground starts: painted topsoil, clay, chalk, gravel, stone and lumps.
