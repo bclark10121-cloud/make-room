@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make Room</title><link rel="icon" href="icon.png">
+<meta name="description" content="Make Room. Dig a room the right size and someone moves in.. For Android and the browser.">
+<style>
+:root{--ink:#e8edf5;--accent:#e9894a;--warm:#f5b841;--card:#2b3a58;--line:rgba(232,237,245,.18);--btn-ink:#1c2638}
+*{box-sizing:border-box}html{background:#1c2638}
+body{margin:0;min-height:100vh;background:linear-gradient(#34466e 0%,#2b3a5c 25%,#233049 55%,#1c2638 100%);background-color:#1c2638;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:18px 20px 60px}
+.back{font-size:14px;opacity:.85}.back a{color:inherit;text-decoration:none}.back a:hover{text-decoration:underline}
+header{text-align:center;margin-top:8px;color:#e8edf5}.back{color:#e8edf5}
+.icon{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:block;margin:6px auto 0}
+@font-face{font-family:"GameTitle";src:url(title.woff2) format("woff2");font-display:swap}
+h1{font-family:"GameTitle",Georgia,"Times New Roman",serif;font-size:clamp(38px,8vw,62px);letter-spacing:2px;margin:12px 0 0;color:#f1ece2;line-height:1.1;letter-spacing:1px;text-shadow:0 3px 0 #141c2b}
+.tag{letter-spacing:4px;text-transform:uppercase;font-size:12px;opacity:.85;margin:6px 0 4px}
+.hook{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--accent);margin:6px 0 0}
+.lead{font-size:18px;max-width:660px;margin:14px auto 22px;text-wrap:balance}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+a.btn{display:inline-block;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:1px solid rgba(0,0,0,.2)}
+a.primary{background:var(--accent);color:var(--btn-ink)}a.ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+a.btn:focus-visible,.shots a:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.note{font-size:13px;opacity:.85;text-align:center}.note a{color:inherit}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 8px}
+.shots img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:1px;color:var(--accent);font-size:24px;margin:34px 0 10px;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card b{color:var(--warm)}ol,ul{padding-left:20px;margin:6px 0}a{color:var(--warm)}
+footer{margin-top:44px;font-size:13px;opacity:.8;text-align:center}footer a{color:inherit}
+@media (max-width:560px){.shots{grid-template-columns:1fr}.cta a.btn{width:100%;text-align:center}}
+</style></head><body><main>
+<div class="back"><a href="https://bclark10121-cloud.github.io/">&larr; The Game Shelf</a></div>
+<header><img class="icon" src="icon.png" alt=""><h1>Make Room</h1><div class="tag">Dig a room the right size and someone moves in.</div>
+<p class="hook">The hole you dig is someone's home.</p>
+<p class="lead">Dig down into a green chalk hill with a brass lamp on your chest. Coal and ironstone glint in the clay as your lamp passes. Fill your sack, then carve a room three cells wide and two high, and the trader moves in. A white chimney pops up on the grass above their room. Sell at their door and buy a bigger sack. Nothing down here can hurt you, and Rope pulls you home for free.</p>
+<div class="cta"><a class="btn primary" href="play/">Play in your browser</a><a class="btn ghost" href="downloads/MakeRoom-v0.1.0.apk">Download for Android (APK)</a></div>
+<p class="note">Version 0.1.0. <a href="release-notes/v0.1.0.md">Release notes</a> &middot; <a href="https://github.com/bclark10121-cloud/make-room/blob/main/BACKLOG.md">Backlog</a></p></header>
+<div class="shots"><a href="shot-1.jpg"><img src="shot-1.jpg" alt="The trader sits in a lamp-lit room dug under the grass, while the digger in a blue work jacket stands by the white chimney smoking above it." width="960" height="540"></a><a href="shot-2.jpg"><img src="shot-2.jpg" alt="A room three cells wide and two tall glows gold around the digger, and the button reads Invite." width="960" height="540"></a><a href="shot-3.jpg"><img src="shot-3.jpg" alt="Deep in the red clay, the digger&#x27;s lamp lights coal and orange ironstone beside a dug shaft." width="960" height="540"></a></div>
+<h2>What kind of game is this?</h2>
+<div class="grid"><div class="card"><b>Dig with a plan.</b> Push down or into a wall to dig. The shape you leave behind can be someone's home.</div><div class="card"><b>The town follows you down.</b> Carve a room the right size and a neighbor moves in, with a chimney on the grass above.</div><div class="card"><b>Nothing hurts you.</b> No foes, no fall damage and no timer. The lamp never runs out. Hold Rope for a free ride up, to the grass or the trader's door.</div><div class="card"><b>Climb your own shafts.</b> Kick from wall to wall to climb back up. A narrow shaft is quick. A wide one takes longer.</div></div>
+<h2>Things to do</h2>
+<ul><li>Dig through soft topsoil and tough red clay in a green chalk hill.</li><li>Find coal and ironstone by lamplight and fill your sack.</li><li>Wall jump up your own shafts, or hold Rope for a free ride up.</li><li>Carve a room three cells wide and two high, then invite the trader in.</li><li>Sell your sack at the trader's door and buy a bigger sack.</li><li>Earn achievements. Your hill saves on your device, in five save slots.</li><li>Pick Quick or Careful dig start in Settings.</li></ul>
+<h2>Controls</h2>
+<div class="grid"><div class="card"><b>Keyboard</b><br>A and D or the arrow keys move. S or Down digs down. Walk into a wall to dig it. Space, W or Up jumps. Jump again against a wall to climb. Hold R for Rope. E invites, sells or opens the shop. Esc opens the Menu.</div><div class="card"><b>Xbox controller</b><br>The left stick or D-pad moves and digs. A jumps. Hold B for Rope. Y invites, sells or opens the shop. View or Menu opens the Menu. In menus A chooses and B goes back.</div><div class="card"><b>Touch</b><br>Push the stick on the left half to move. Push it down or into a wall to dig. Jump, Rope and the Invite or Sell button sit at the bottom right. Menu is at the top right.</div></div>
+<h2>Play with an Xbox controller</h2>
+<p>Any Xbox Wireless Controller with Bluetooth works. That is every Series X|S controller and the Xbox One controllers made since 2016. If the plastic around the Xbox button matches the face of the controller, it has Bluetooth. Other controllers that your phone or browser sees as a standard gamepad use the same buttons.</p>
+<div class="grid"><div class="card"><b>On Android</b><ol><li>Hold the Xbox button to turn the controller on.</li><li>Hold the small Pair button on top for 3 seconds, until the Xbox button flashes fast.</li><li>On your phone, open Settings, then Connected devices, then Pair new device.</li><li>Tap Xbox Wireless Controller. The Xbox button stays lit when it is connected.</li><li>Open Make Room. The touch buttons hide as soon as you use the controller.</li></ol></div><div class="card"><b>In your browser</b><ol><li>Connect the controller to your computer with a USB cable or Bluetooth.</li><li>Open Play in your browser. Chrome, Edge, Firefox and Safari all work.</li><li>Press any button once after the game loads, so the browser sees the controller.</li></ol></div><div class="card"><b>Menus</b><br>The D-pad or left stick moves between buttons. A chooses and B goes back. You can play the whole game with only the controller.</div></div>
+<h2>Install on Android</h2>
+<ol><li>Tap Download for Android on this page.</li><li>Open the file. Allow installs from your browser if your phone asks.</li><li>Tap Install, then Open.</li></ol>
+<p class="note">Android may show a Play Protect notice for apps from outside the Play Store. Version 0.1.0 installs over the last version and keeps your saves.</p>
+<h2>Feedback wanted</h2>
+<ul><li>How digging and climbing feel.</li><li>Whether the room check makes sense when a room almost fits.</li><li>Anything that looks wrong, with a screenshot.</li><li>Your phone or browser.</li></ul>
+<footer>Make Room. Early test build, so expect rough edges. Music: "Fireflies and Stardust" and "Pleasant Porridge" by Kevin MacLeod (incompetech.com), licensed CC BY 4.0, found through Patch.gg. Title font Coustard (SIL Open Font License). <a href="https://github.com/bclark10121-cloud/make-room/blob/main/CREDITS.md">Credits</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="https://bclark10121-cloud.github.io/">More games on The Game Shelf</a></footer>
+</main><script src="/plays.js" defer></script></body></html>
