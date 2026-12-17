@@ -1,6 +1,6 @@
 # Credits
 
-Make Room is an original game. The hill, the digger, the rooms, the families and every rule are built in code for this game. No personal names here (G1.11).
+Make Room is an original game. The hill, the rooms, the families and every rule are built in code for this game. The digger is a sprite sheet rendered from a toy model made for this game (below). No personal names here (G1.11).
 
 ## Music (found through the Patch.gg asset library)
 
@@ -20,6 +20,7 @@ Make Room is an original game. The hill, the digger, the rooms, the families and
 
 - The Clay and wood sound effects (`audio/click.wav`, `dig.wav`, `lump.wav`, `jump.wav`, `wall.wav`, `fits.wav`, `door.wav`, `puff.wav` and `coins.wav`), made in code from filtered noise and tones for BC's pick of 2026-12-16.
 - `audio/blip.wav` and `audio/pick.wav` from the studio starter, made by `tools/make_starter_audio.py`.
+- The digger (`art/digger.png`, `art/sack.png` and `art/sack_full.png`), made for Make Room through Gemini (Nano Banana Pro, through `tools/nano_banana.py`) and Meshy (Image to 3D, licence Private, owned by the studio) from original reference art (G8.3, G8.4), 2026-12-17. Rendered to a sprite sheet in Blender with the scripts in `tools/digger/`.
 
 ## Tools
 

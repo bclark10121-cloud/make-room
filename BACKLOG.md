@@ -1,23 +1,22 @@
 # Make Room: backlog
 
-Updated 2026-12-16. BC decides the order.
+Updated 2026-12-17. BC decides the order.
 
 ## Done
 
 - 0.1.0 The first room (2026-12-16). A chalk hill to dig. Coal and ironstone in topsoil and clay. Wall jumps and free Rope. The trader's card asks for a room 3 wide and 2 tall. Dig it, invite the trader, a white chimney smokes on the grass and the trader buys your lumps at the door. A bigger sack in the shop. The Down the shaft start screen, the Pick in the ground icon, five save slots and the standard Settings.
+- 0.2.0 The digger (2026-12-17). The digger is a rendered 3D toy model now: 41 frames in 10 moves (stand, walk, dig sideways, dig down, jump, fall, land, wall slide, wall kick and Rope), made through Gemini and Meshy and rendered in Blender. The pick swing lands on each hit. The sack on the back grows as it fills. The lamp glows softly. The start screen digger rides the lift in the new look.
 
 ## Now
 
-- 0.2 The digger. Next, on BC's go.
+- 0.3 The ground. Next, on BC's go.
 
 ## Asked for by BC, not built yet
 
-- A higher resolution and better animated digger (2026-12-16 night). Release 0.2 The digger.
 - Painted pictures for the rocks and the ground (2026-12-16 night). Release 0.3 The ground.
 
 ## Release plan (from `ideas/n3/PLAN.md`)
 
-- 0.2 The digger: a higher resolution digger with smoother walk, dig, jump, wall slide and Rope poses.
 - 0.3 The ground: painted pictures for topsoil, clay, chalk, gravel, stone and the ore lumps.
 - 0.4 The ridge: a second family and the room shapes that follow.
 - 0.5 The lift: a lift down the main shaft. Rope came early, in 0.1.
@@ -54,6 +53,15 @@ Updated 2026-12-16. BC decides the order.
 - `project.godot` lists the feature tag 4.6 while the game builds on Godot 4.7.2.
 - The page says "chalk hill", but 0.1 has no chalk layer yet. The chalk comes with the deeper ground.
 
+## Review notes from 0.2.0 (G7.14, small things for BC to pick)
+
+- A calmer walk. The toy's short legs make the no-slide walk a quick scamper, about 6 full strides (12 steps) a second. A longer stride value would slow the legs to about 4 strides a second with a little foot slide.
+- The lamp light and the lump target ignore the short landing squash, so for 0.14 s after a moving landing they sit 2 to 3 units off the drawn digger.
+- The sheet has no gap between cells. Nothing bleeds at phone size, but a 2 pixel gap would make mipmaps safe at every size.
+- The sheet imports lossless, not VRAM compressed (E3.3 lists VRAM compression). Fine for 2D art, worth a look if memory gets tight.
+- `digger_art.gd` can load a raw sheet from outside `res://` for the test stub. Only the tests use it. It could move into the test.
+- In the Rope pose the raised near arm hides the face.
+
 ## Later
 
 - A sideways hill: dig into a cliff face, not down.
@@ -81,3 +89,4 @@ Updated 2026-12-16. BC decides the order.
 - 2026-12-16, night: the look and sound picks. Pick in the ground icon, the blue work jacket digger, one digger, a chalk hill, Down the shaft, dusk blue and ember, Coustard, clean toy render, The town on the shaft, Fireflies and Stardust, Pleasant Porridge, Clay and wood, Free rope, Push to dig, "Dig a room the right size and someone moves in.", Make Room, Below the water table next.
 - 2026-12-16, night: "Yes, start 0.1". Brief approved. The game starts.
 - 2026-12-16, night: "in the next release, we need a higher resolution and better animated main chararacter and then start adding background images for rocks and ground". Then "After 0.1 ships". 0.1 ships with the drawn toy look. 0.2 is the new digger, 0.3 the rock and ground pictures. The ridge moves to 0.4.
+- 2026-12-17: "Start 0.2". 0.2 The digger starts.
