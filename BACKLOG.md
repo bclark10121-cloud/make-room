@@ -1,6 +1,6 @@
 # Make Room: backlog
 
-Updated 2026-12-17. BC decides the order.
+Updated 2026-12-18. BC decides the order.
 
 ## Done
 
@@ -9,26 +9,26 @@ Updated 2026-12-17. BC decides the order.
 - 0.2.1 The calmer walk (2026-12-17). The digger walks at about 4 strides a second instead of 6. His feet slide a little. A number in `data/tuning.json` (`look.walk_cadence`) sets it.
 - 0.3.0 The ground (2026-12-17). Painted topsoil, clay and edge stone in play, a soft wave where topsoil meets clay and the ground faintly on dug walls. Six painted coal and ironstone lumps. The start screen rides down through painted topsoil, clay, chalk, gravel and stone. Made through Gemini and `tools/ground/make_ground.py`.
 - 0.4.0 The ridge (2026-12-17). Two families wait on the grass with their carts beside the trader. Up to three cards show at once and a room goes to the first card it fits. Nell's lot takes a room 3 by 2 anywhere. Ada's lot wants the room next door to Nell's, one wall between and the floors level. Each family brings a gift of 20 coins, says a line when it moves in and gets its own piece at home: a drawer cot and a teapot table. Next Door is earned when Ada moves in.
+- 0.5.0 Sell and upgrade (2026-12-18). The loop is dig, sell, upgrade and dig deeper. Chalk lies under the clay, too hard for the first pick. The smith moves into a room you dig, opens a forge and sells the honed pick (80) and the steel pick (82). The steel pick breaks chalk. The chalk holds flint (5), thunderbolts (7) and shepherd's crowns (13). The trader sells sacks of 12, 18 and 25. The hill is 50 by 48, and old hills keep their homes and digging. Notes show again.
 
 ## Now
 
-- 0.5 The lift. Next, on BC's go.
+- Next: 0.6 Lamp and boots, on BC's go. The lamp maker (see lumps further) and the cobbler (a higher wall kick, a faster climb).
 
 ## Asked for by BC, not built yet
 
 - None. The painted rocks and ground (2026-12-16 night) shipped in 0.3.0.
 
-## Release plan (from `ideas/n3/PLAN.md`)
+## Release plan (the sell and upgrade loop, BC 2026-12-17, `ideas/n3/PLAN.md`)
 
-- 0.3 The ground: done in 0.3.0. Chalk and gravel are painted and wait for 0.6.
+- 0.3 The ground: done in 0.3.0.
 - 0.4 The ridge: done in 0.4.0. Two families, the next door rule and gifts.
-- 0.5 The lift: a lift down the main shaft. Rope came early, in 0.1.
-- 0.6 Loose ground: gravel that slides when you dig under it.
-- 0.7 Stone: hard ground that needs the better pick.
-- 0.8 Finds: odd things in pockets of the hill, and the Journal.
-- 0.9 The well: the deepest family and the spring.
-- 0.10 The look: the rest of the art.
-- 0.11 The hook: the page, the Shelf and the store pictures.
+- 0.5 Sell and upgrade: done in 0.5.0. Lumps worth more the deeper you go, the chalk layer under the clay, the smith and the pick line, the sack line up to 25.
+- 0.6 Lamp and boots: the lamp maker (see lumps further) and the cobbler (a higher wall kick, a faster climb).
+- 0.7 The lift: a lift down your main shaft.
+- 0.8 Stone: the stone layer, the third pick and a deep lump. Loose gravel may join here.
+- 0.9 Finds and the journal.
+- 0.10 The well, then the look, then the hook.
 
 ## Ideas to choose from (BC picks by number)
 
@@ -85,6 +85,18 @@ Updated 2026-12-17. BC decides the order.
 - The Tester carve command leaves cells dug when a try fails. It never uses the side that holds Nell's door.
 - Two of the still stars in the sky sit close to the HUD and read like stray dots.
 
+## Review notes from 0.5.0 (G7.14 and the gate, small things for BC to pick)
+
+- The honed pick (80) and the steel pick (82) cost almost the same. The pace check sets them. Tune after BC plays.
+- The big sack (550) and the huge sack (1400) take a long dig. The pace bot reaches the huge sack at about 14 bot minutes.
+- In a 0.4.0 hill, rows 22 and 23 were clay and load as chalk now, with new chalk lumps. A half dug clay cell there becomes chalk with 1 hit left.
+- Straight Down now needs the steel pick, because its row is the first chalk row.
+- The smith's home line never shows. Only a neighbor without a shop says its home line. The trader's line was already unused.
+- The bottom row 47 is diggable chalk. The world below it counts as solid, so nothing falls out.
+- `check_ore_values` in `dig_check.gd` names a want table (flint 6, thunderbolt 12, crown 25) but checks only the order. The data says 5, 7 and 13.
+- `check_no_stuck` counts lumps in cells the trader's and smith's rings later wall in. The 1.25 margin covers it.
+- Chalk outside the lamp reads mid gray. The lamp shows it white.
+
 ## Later
 
 - A sideways hill: dig into a cliff face, not down.
@@ -116,3 +128,5 @@ Updated 2026-12-17. BC decides the order.
 - 2026-12-17: "Calmer walk first". 0.2.1 The calmer walk comes before 0.3: about 4 strides a second, a little foot slide.
 - 2026-12-17: "lets work on make room game next release". 0.3 The ground starts: painted topsoil, clay, chalk, gravel, stone and lumps.
 - 2026-12-17: "Start 0.4". 0.4 The ridge starts: three cards, the next door rule, two families and gifts.
+- 2026-12-17: "I dont like the gameplay loop. i want it closer to steamworld dig". Picked "Sell and upgrade" from four parts of that loop (not the dimming lamp, the caves or danger). The calm pillars stay. Pillar 1 becomes "Dig deeper, sell, upgrade, dig deeper". Shopkeepers open shops in rooms you dig. Nell's lot and Ada's lot stay as homes.
+- 2026-12-17: "Yes, start 0.5". 0.5 Sell and upgrade starts. A new tagline waits for BC's pick.
