@@ -10,10 +10,11 @@ Updated 2026-12-18. BC decides the order.
 - 0.3.0 The ground (2026-12-17). Painted topsoil, clay and edge stone in play, a soft wave where topsoil meets clay and the ground faintly on dug walls. Six painted coal and ironstone lumps. The start screen rides down through painted topsoil, clay, chalk, gravel and stone. Made through Gemini and `tools/ground/make_ground.py`.
 - 0.4.0 The ridge (2026-12-17). Two families wait on the grass with their carts beside the trader. Up to three cards show at once and a room goes to the first card it fits. Nell's lot takes a room 3 by 2 anywhere. Ada's lot wants the room next door to Nell's, one wall between and the floors level. Each family brings a gift of 20 coins, says a line when it moves in and gets its own piece at home: a drawer cot and a teapot table. Next Door is earned when Ada moves in.
 - 0.5.0 Sell and upgrade (2026-12-18). The loop is dig, sell, upgrade and dig deeper. Chalk lies under the clay, too hard for the first pick. The smith moves into a room you dig, opens a forge and sells the honed pick (80) and the steel pick (82). The steel pick breaks chalk. The chalk holds flint (5), thunderbolts (7) and shepherd's crowns (13). The trader sells sacks of 12, 18 and 25. The hill is 50 by 48, and old hills keep their homes and digging. Notes show again.
+- 0.6.0 Lamp and boots (2026-12-18). The lamp maker and the cobbler join the ridge and open shops in rooms you dig. The bright lamp (300) lights 5 cells and the twin wick lamp (360) 6, so lumps show from further off. The hobnail boots (110) kick higher off walls and the laced boots (140) jump higher. The first lamp and boots need the steel pick. Every neighbor says a home line when they move in. A button held from closing a talk, a shop or the Menu waits for a release.
 
 ## Now
 
-- Next: 0.6 Lamp and boots, on BC's go. The lamp maker (see lumps further) and the cobbler (a higher wall kick, a faster climb).
+- Next: 0.7 The lift, on BC's go. A lift down your main shaft.
 
 ## Asked for by BC, not built yet
 
@@ -24,7 +25,7 @@ Updated 2026-12-18. BC decides the order.
 - 0.3 The ground: done in 0.3.0.
 - 0.4 The ridge: done in 0.4.0. Two families, the next door rule and gifts.
 - 0.5 Sell and upgrade: done in 0.5.0. Lumps worth more the deeper you go, the chalk layer under the clay, the smith and the pick line, the sack line up to 25.
-- 0.6 Lamp and boots: the lamp maker (see lumps further) and the cobbler (a higher wall kick, a faster climb).
+- 0.6 Lamp and boots: done in 0.6.0, two steps per line. The third lamp and boots come with 0.8 Stone. The lamp maker (see lumps further) and the cobbler (a higher wall kick, a faster climb).
 - 0.7 The lift: a lift down your main shaft.
 - 0.8 Stone: the stone layer, the third pick and a deep lump. Loose gravel may join here.
 - 0.9 Finds and the journal.
@@ -49,7 +50,6 @@ Updated 2026-12-18. BC decides the order.
 
 ## Review notes from 0.1.0 (G7.14, small fixes for BC to pick)
 
-- A held button carries over when a pause closes. A or Space that closes the talk box or the shop can jump, and B that closes the Menu starts filling Rope.
 - When every grass cell over a home is already dug, the chimney floats over the open shaft.
 - The key names in How to play are fixed text. They do not follow Change controls (G5.22). The hints do.
 - A hand edited save can build a home over solid ground. It does not crash.
@@ -96,6 +96,17 @@ Updated 2026-12-18. BC decides the order.
 - `check_ore_values` in `dig_check.gd` names a want table (flint 6, thunderbolt 12, crown 25) but checks only the order. The data says 5, 7 and 13.
 - `check_no_stuck` counts lumps in cells the trader's and smith's rings later wall in. The 1.25 margin covers it.
 - Chalk outside the lamp reads mid gray. The lamp shows it white.
+
+## Review notes from 0.6.0 (G7.14 and the gate, small things for BC to pick)
+
+- Prices rise only a little along each line: picks 80 and 82, lamps 300 and 360, boots 110 and 140. The pace check set them on three hills. Tune after BC plays.
+- On some hills outside the pace check's three, a buy lands a few seconds outside its window (seed 2026 sack_12 at 2.09 and pick_2 at 4.40, seed 99 lamp_1 at 6.83).
+- The pace bot carves its later rooms at fixed columns 24, 28, 32 and 36.
+- The bigger lamp scans more cells for lumps each frame (15 by 15 at radius 6 against 11 by 11). Check the frame rate on a phone.
+- On a ridge full of shafts a cart can stand up to 3 cells from its owner, or be left off.
+- A mirrored cart flips only its handles and back leg. The load on it stays as drawn.
+- The R4 review case in `dig_check.gd` now runs with six cards on the ridge, not the real three.
+- The laced boots let the digger hop out of a room 2 tall without a wall. Kept as a calm win.
 
 ## Later
 
