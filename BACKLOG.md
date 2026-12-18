@@ -8,10 +8,11 @@ Updated 2026-12-17. BC decides the order.
 - 0.2.0 The digger (2026-12-17). The digger is a rendered 3D toy model now: 41 frames in 10 moves (stand, walk, dig sideways, dig down, jump, fall, land, wall slide, wall kick and Rope), made through Gemini and Meshy and rendered in Blender. The pick swing lands on each hit. The sack on the back grows as it fills. The lamp glows softly. The start screen digger rides the lift in the new look.
 - 0.2.1 The calmer walk (2026-12-17). The digger walks at about 4 strides a second instead of 6. His feet slide a little. A number in `data/tuning.json` (`look.walk_cadence`) sets it.
 - 0.3.0 The ground (2026-12-17). Painted topsoil, clay and edge stone in play, a soft wave where topsoil meets clay and the ground faintly on dug walls. Six painted coal and ironstone lumps. The start screen rides down through painted topsoil, clay, chalk, gravel and stone. Made through Gemini and `tools/ground/make_ground.py`.
+- 0.4.0 The ridge (2026-12-17). Two families wait on the grass with their carts beside the trader. Up to three cards show at once and a room goes to the first card it fits. Nell's lot takes a room 3 by 2 anywhere. Ada's lot wants the room next door to Nell's, one wall between and the floors level. Each family brings a gift of 20 coins, says a line when it moves in and gets its own piece at home: a drawer cot and a teapot table. Next Door is earned when Ada moves in.
 
 ## Now
 
-- 0.4 The ridge. Next, on BC's go.
+- 0.5 The lift. Next, on BC's go.
 
 ## Asked for by BC, not built yet
 
@@ -20,7 +21,7 @@ Updated 2026-12-17. BC decides the order.
 ## Release plan (from `ideas/n3/PLAN.md`)
 
 - 0.3 The ground: done in 0.3.0. Chalk and gravel are painted and wait for 0.6.
-- 0.4 The ridge: a second family and the room shapes that follow.
+- 0.4 The ridge: done in 0.4.0. Two families, the next door rule and gifts.
 - 0.5 The lift: a lift down the main shaft. Rope came early, in 0.1.
 - 0.6 Loose ground: gravel that slides when you dig under it.
 - 0.7 Stone: hard ground that needs the better pick.
@@ -74,6 +75,16 @@ Updated 2026-12-17. BC decides the order.
 - The start screen's chalk span and join blend numbers are code constants in `title_art.gd`, like the rest of that scene.
 - Two readers of `data/ores.json`: `hill.gd` for play and `HillArt.ore_defs()` for the cart.
 
+## Review notes from 0.4.0 (G7.14 and the gate, small things for BC to pick)
+
+- Ada's lot can still wait for good if wide holes sit on both sides of Nell's home at its floor, or if Nell's home sits between the trader's home and the hill's edge. Holes cannot be filled. A room above or below Nell's, or a way to fill a hole, would end it.
+- A cart pushed off a shaft can end up a few cells from its family. Moving the family with its cart needs a different rule.
+- The test browser draws in software at 5.0 frames a second right after a new game, down from 7.0 in 0.3.0. The families add draw calls. Check on BC's phone. Drawing each person in one pass would help if it shows.
+- When the phone is upright, the big card reaches into the left half of the screen, where the thumb moves.
+- The trader's cart can stand close to the Rope post.
+- The Tester carve command leaves cells dug when a try fails. It never uses the side that holds Nell's door.
+- Two of the still stars in the sky sit close to the HUD and read like stray dots.
+
 ## Later
 
 - A sideways hill: dig into a cliff face, not down.
@@ -104,3 +115,4 @@ Updated 2026-12-17. BC decides the order.
 - 2026-12-17: "Start 0.2". 0.2 The digger starts.
 - 2026-12-17: "Calmer walk first". 0.2.1 The calmer walk comes before 0.3: about 4 strides a second, a little foot slide.
 - 2026-12-17: "lets work on make room game next release". 0.3 The ground starts: painted topsoil, clay, chalk, gravel, stone and lumps.
+- 2026-12-17: "Start 0.4". 0.4 The ridge starts: three cards, the next door rule, two families and gifts.
