@@ -11,22 +11,23 @@ Updated 2026-12-18. BC decides the order.
 - 0.4.0 The ridge (2026-12-17). Two families wait on the grass with their carts beside the trader. Up to three cards show at once and a room goes to the first card it fits. Nell's lot takes a room 3 by 2 anywhere. Ada's lot wants the room next door to Nell's, one wall between and the floors level. Each family brings a gift of 20 coins, says a line when it moves in and gets its own piece at home: a drawer cot and a teapot table. Next Door is earned when Ada moves in.
 - 0.5.0 Sell and upgrade (2026-12-18). The loop is dig, sell, upgrade and dig deeper. Chalk lies under the clay, too hard for the first pick. The smith moves into a room you dig, opens a forge and sells the honed pick (80) and the steel pick (82). The steel pick breaks chalk. The chalk holds flint (5), thunderbolts (7) and shepherd's crowns (13). The trader sells sacks of 12, 18 and 25. The hill is 50 by 48, and old hills keep their homes and digging. Notes show again.
 - 0.6.0 Lamp and boots (2026-12-18). The lamp maker and the cobbler join the ridge and open shops in rooms you dig. The bright lamp (300) lights 5 cells and the twin wick lamp (360) 6, so lumps show from further off. The hobnail boots (110) kick higher off walls and the laced boots (140) jump higher. The first lamp and boots need the steel pick. Every neighbor says a home line when they move in. A button held from closing a talk, a shop or the Menu waits for a release.
+- 0.7.0 The town (2026-12-19). Room building is gone. The trader, the smith, the lamp maker and the cobbler sell from four little houses on the grass beside the start shaft, all open from the start. Rope lands at the trader's door. Nell's lot and Ada's lot left. Five new achievements. Lamps 500 and 520, boots 130 and 200. The start screen shows the town at the top of the ride.
 
 ## Now
 
-- Next: 0.7 The lift, on BC's go. A lift down your main shaft.
+- Next: BC's pick. 0.8 Stone is next on the plan.
 
 ## Asked for by BC, not built yet
 
 - None. The painted rocks and ground (2026-12-16 night) shipped in 0.3.0.
 
-## Release plan (the sell and upgrade loop, BC 2026-12-17, `ideas/n3/PLAN.md`)
+## Release plan (the sell and upgrade loop, BC 2026-12-17, the surface town, BC 2026-12-18, `ideas/n3/PLAN.md`)
 
 - 0.3 The ground: done in 0.3.0.
 - 0.4 The ridge: done in 0.4.0. Two families, the next door rule and gifts.
 - 0.5 Sell and upgrade: done in 0.5.0. Lumps worth more the deeper you go, the chalk layer under the clay, the smith and the pick line, the sack line up to 25.
 - 0.6 Lamp and boots: done in 0.6.0, two steps per line. The third lamp and boots come with 0.8 Stone. The lamp maker (see lumps further) and the cobbler (a higher wall kick, a faster climb).
-- 0.7 The lift: a lift down your main shaft.
+- 0.7 The town: done in 0.7.0. Shops in houses on the grass, room building gone. The lift is dropped with the rooms.
 - 0.8 Stone: the stone layer, the third pick and a deep lump. Loose gravel may join here.
 - 0.9 Finds and the journal.
 - 0.10 The well, then the look, then the hook.
@@ -37,16 +38,16 @@ Updated 2026-12-18. BC decides the order.
 2. Below the water table. A pump keeper drains the flooded layer one room at a time. BC's pick for the area after the first hill (2026-12-16).
 3. Mine carts. Lay rails along a level tunnel for a fast ride sideways.
 4. Stairs. Carve steps in place of a shaft. Slow to dig, easy to walk up with a full sack.
-5. A peddler. Moves into any empty room for one day and pays double for one kind of lump.
-6. Water channels. Lead the spring into rooms. A laundry and a bath house want it.
-7. The digger's own room. One room you carve for yourself. It holds the journal and the records. Nothing to furnish.
+5. A peddler. A cart parks on the grass for one day and pays double for one kind of lump.
+6. Ladders. A shop sells ladders you place in a shaft for an easy climb with a full sack.
+7. A fifth house. A finds keeper who buys rare finds and fills the journal.
 8. Night on the hill. Windows glow and night animals come out in the pockets.
-9. Winter. Snow on the grass. Families on the ridge ask for rooms below the frost.
-10. Chimney pots. Each family's chimney gets a pot from the player level rewards.
+9. Winter. Snow on the grass and on the town roofs.
+10. Chimney pots. Each house's chimney gets a pot from the player level rewards.
 11. A dog that digs beside you and sniffs out finds. Flag: N8's dog already barks at loads.
 12. Old diggers' notes. Scraps in the pockets tell how the hill was first dug.
 13. Photo mode (K10) of the whole hill in cross section.
-14. The Christmas toggle (G4.5): lights down the lift shaft and snow caps on the chimneys.
+14. The Christmas toggle (G4.5): lights on the town houses and snow caps on the chimneys.
 
 ## Review notes from 0.1.0 (G7.14, small fixes for BC to pick)
 
@@ -97,6 +98,18 @@ Updated 2026-12-18. BC decides the order.
 - `check_no_stuck` counts lumps in cells the trader's and smith's rings later wall in. The 1.25 margin covers it.
 - Chalk outside the lamp reads mid gray. The lamp shows it white.
 
+## Review notes from 0.7.0 (G7.14 and the gate, small things for BC to pick)
+
+- The working tagline "Dig down, sell up, dig deeper." and the hook wait for BC's pick.
+- With Reduce motion on, the start screen holds in the clay, so the town never shows. Holding at the grass is a one-line change.
+- Held upright on a tall phone, the start screen houses draw at about half size.
+- On an old hill whose grass was dug, a house can stand right next to another or over the start column.
+- The keepers' lines are saved per hill. Old 0.7.0 test saves start with none heard.
+- In the headless test browser the game runs at about 4 frames a second, so held-button browser tests hold until the game reacts, not for a fixed time.
+- The Gemini style block in CLAUDE.md still says "a town living in rooms dug into it". Only BC changes it.
+- STANDARDS_OVERRIDES.md still lists the Room guide assist. Only BC changes it.
+- The old 0.6.0 review notes about rooms, carts and the ridge no longer apply.
+
 ## Review notes from 0.6.0 (G7.14 and the gate, small things for BC to pick)
 
 - Prices rise only a little along each line: picks 80 and 82, lamps 300 and 360, boots 110 and 140. The pace check set them on three hills. Tune after BC plays.
@@ -111,8 +124,7 @@ Updated 2026-12-18. BC decides the order.
 ## Later
 
 - A sideways hill: dig into a cliff face, not down.
-- Families that visit each other along the tunnels you dug.
-- The other assists (G4.12): Soft ground, Room guide and Slow slide.
+- The other assists (G4.12): Soft ground and Slow slide.
 
 ## Not planned (they break the pillars)
 
@@ -124,6 +136,7 @@ Updated 2026-12-18. BC decides the order.
 - Steam robots, a western town or a gold rush (the reference and Sundown Row).
 - An ancient machine or lost race at the bottom (the reference).
 - Furniture, rent, needs bars and feeding (chores).
+- Room and home building, families and move-ins (BC, 2026-12-18).
 - Purchases, ads and wait timers (G6.13).
 
 ## Decisions from BC
@@ -141,3 +154,7 @@ Updated 2026-12-18. BC decides the order.
 - 2026-12-17: "Start 0.4". 0.4 The ridge starts: three cards, the next door rule, two families and gifts.
 - 2026-12-17: "I dont like the gameplay loop. i want it closer to steamworld dig". Picked "Sell and upgrade" from four parts of that loop (not the dimming lamp, the caves or danger). The calm pillars stay. Pillar 1 becomes "Dig deeper, sell, upgrade, dig deeper". Shopkeepers open shops in rooms you dig. Nell's lot and Ada's lot stay as homes.
 - 2026-12-17: "Yes, start 0.5". 0.5 Sell and upgrade starts. A new tagline waits for BC's pick.
+- 2026-12-18: "finish 0.5 review and release". 0.5.0 ships.
+- 2026-12-18: "Start 0.6". 0.6 Lamp and boots starts and ships.
+- 2026-12-18: "Start 0.7", then "lets pause this relase until i more tokens". The lift paused mid-build.
+- 2026-12-18: "remove any of the build a room gameplay and text from NPCs ... remove the idea of the building a home gameplay". Picked "Surface town, calm". Shopkeepers sell from little houses on the grass. You only dig, sell and upgrade. Nell's lot and Ada's lot go. No foes, no fall damage and the lamp never runs out. The lift is dropped.
