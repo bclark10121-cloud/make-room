@@ -12,6 +12,7 @@ Updated 2026-12-18. BC decides the order.
 - 0.5.0 Sell and upgrade (2026-12-18). The loop is dig, sell, upgrade and dig deeper. Chalk lies under the clay, too hard for the first pick. The smith moves into a room you dig, opens a forge and sells the honed pick (80) and the steel pick (82). The steel pick breaks chalk. The chalk holds flint (5), thunderbolts (7) and shepherd's crowns (13). The trader sells sacks of 12, 18 and 25. The hill is 50 by 48, and old hills keep their homes and digging. Notes show again.
 - 0.6.0 Lamp and boots (2026-12-18). The lamp maker and the cobbler join the ridge and open shops in rooms you dig. The bright lamp (300) lights 5 cells and the twin wick lamp (360) 6, so lumps show from further off. The hobnail boots (110) kick higher off walls and the laced boots (140) jump higher. The first lamp and boots need the steel pick. Every neighbor says a home line when they move in. A button held from closing a talk, a shop or the Menu waits for a release.
 - 0.7.0 The town (2026-12-19). Room building is gone. The trader, the smith, the lamp maker and the cobbler sell from four little houses on the grass beside the start shaft, all open from the start. Rope lands at the trader's door. Nell's lot and Ada's lot left. Five new achievements. Lamps 500 and 520, boots 130 and 200. The start screen shows the town at the top of the ride.
+- 0.7.1 Dig up (2026-12-19). Push up to dig the cell over your head, standing or by a wall, where the digger holds on while the pick works. The start jump reaches 2.42 cells and the start kick 2.65, so a 2-cell step, a 3-wide shaft, a lone rock and a closed pit no longer trap you. Hobnail boots kick 3.27 and laced boots jump 3.01. W and Up dig up when the pick can break the ground overhead, else jump.
 
 ## Now
 
@@ -98,6 +99,15 @@ Updated 2026-12-18. BC decides the order.
 - `check_no_stuck` counts lumps in cells the trader's and smith's rings later wall in. The 1.25 margin covers it.
 - Chalk outside the lamp reads mid gray. The lamp shows it white.
 
+## Review notes from 0.7.1 (G7.14 and the gate, small things for BC to pick)
+
+- The dig up swing uses the side dig frames with the pick raised. New Blender frames would read better.
+- On the keyboard, W plus D under breakable ground digs up, not sideways. The up-over-sideways rule covers the stick, touch and the D-pad only.
+- A player who put W on another action in 0.7.0 and kept Up on Jump loses Up from Jump.
+- Digging up a hard cell can be held past a second with no Toggle row (G5.23), the same as digging down.
+- With the higher kicks a 3-wide shaft climbs as fast as a narrow one.
+- The fixed controls file is saved through a private kit call. A public save call in the kit needs BC's yes.
+
 ## Review notes from 0.7.0 (G7.14 and the gate, small things for BC to pick)
 
 - The working tagline "Dig down, sell up, dig deeper." and the hook wait for BC's pick.
@@ -158,3 +168,5 @@ Updated 2026-12-18. BC decides the order.
 - 2026-12-18: "Start 0.6". 0.6 Lamp and boots starts and ships.
 - 2026-12-18: "Start 0.7", then "lets pause this relase until i more tokens". The lift paused mid-build.
 - 2026-12-18: "remove any of the build a room gameplay and text from NPCs ... remove the idea of the building a home gameplay". Picked "Surface town, calm". Shopkeepers sell from little houses on the grass. You only dig, sell and upgrade. Nell's lot and Ada's lot go. No foes, no fall damage and the lamp never runs out. The lift is dropped.
+- 2026-12-19: "continue", then 0.7.0 The town ships. Shelf picture: "Keep 1 The town" (the four houses on the grass).
+- 2026-12-19: "i keep getting stuck, I also need to be able to dig up on a rock. maybe also allow the user to jump better off another rock or wall." 0.7.1 Dig up: dig up, a higher start jump and kick, kicks off a lone rock.
