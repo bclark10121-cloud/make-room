@@ -151,8 +151,8 @@ Updated 2026-12-18. BC decides the order.
 
 ## Decisions from BC
 
-- 2026-11-16: N3 on the ideas list, like SteamWorld Dig, with no enemies and no fall damage.
-- 2026-12-16: "lets build a new game from out github backlog like steamworld dig 1 and 2. take time to define the gameplay, features, and way to seperate it from the original game". N3 picked to plan.
+- 2026-11-16: N3 on the ideas list, a dig down and sell game, with no enemies and no fall damage.
+- 2026-12-16: "lets build a new game from out github backlog like [a dig down and sell game and its sequel]. take time to define the gameplay, features, and way to seperate it from the original game". N3 picked to plan.
 - 2026-12-16, night: "A Make Room". The core is picked.
 - 2026-12-16, night: "Yes, build it". The look and sound page went live: https://bclark10121-cloud.github.io/bc-decisions/2026-12-16-n3-look-and-sound/
 - 2026-12-16, night: the look and sound picks. Pick in the ground icon, the blue work jacket digger, one digger, a chalk hill, Down the shaft, dusk blue and ember, Coustard, clean toy render, The town on the shaft, Fireflies and Stardust, Pleasant Porridge, Clay and wood, Free rope, Push to dig, "Dig a room the right size and someone moves in.", Make Room, Below the water table next.
@@ -162,7 +162,7 @@ Updated 2026-12-18. BC decides the order.
 - 2026-12-17: "Calmer walk first". 0.2.1 The calmer walk comes before 0.3: about 4 strides a second, a little foot slide.
 - 2026-12-17: "lets work on make room game next release". 0.3 The ground starts: painted topsoil, clay, chalk, gravel, stone and lumps.
 - 2026-12-17: "Start 0.4". 0.4 The ridge starts: three cards, the next door rule, two families and gifts.
-- 2026-12-17: "I dont like the gameplay loop. i want it closer to steamworld dig". Picked "Sell and upgrade" from four parts of that loop (not the dimming lamp, the caves or danger). The calm pillars stay. Pillar 1 becomes "Dig deeper, sell, upgrade, dig deeper". Shopkeepers open shops in rooms you dig. Nell's lot and Ada's lot stay as homes.
+- 2026-12-17: "I dont like the gameplay loop. i want it closer to [that dig game]". Picked "Sell and upgrade" from four parts of that loop (not the dimming lamp, the caves or danger). The calm pillars stay. Pillar 1 becomes "Dig deeper, sell, upgrade, dig deeper". Shopkeepers open shops in rooms you dig. Nell's lot and Ada's lot stay as homes.
 - 2026-12-17: "Yes, start 0.5". 0.5 Sell and upgrade starts. A new tagline waits for BC's pick.
 - 2026-12-18: "finish 0.5 review and release". 0.5.0 ships.
 - 2026-12-18: "Start 0.6". 0.6 Lamp and boots starts and ships.
